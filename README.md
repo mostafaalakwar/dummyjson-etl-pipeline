@@ -97,8 +97,8 @@ These instructions assume Windows, PowerShell, Python 3.13, and a locally access
 ### 1. Clone the repository
 
 ```powershell
-git clone <YOUR_GITHUB_REPOSITORY_URL>
-cd <YOUR_REPOSITORY_FOLDER>
+git clone https://github.com/mostafaalakwar/dummyjson-etl-pipeline.git
+cd dummyjson-etl-pipeline
 ```
 
 ### 2. Create and activate a virtual environment
